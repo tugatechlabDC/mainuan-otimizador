@@ -58,17 +58,17 @@ sudo apt install ./mainuan-otimizador_3.0.0_all.deb
  
 ```bash
 sudo apt remove mainuan-otimizador
-
+```
 Também pode abri-lo diretamente na Mainuan Store ou noutro centro de software.
 
-**Requisitos:** Python 3.10 ou superior, PySide6 (ou PyQt5), systemd, polkit (`pkexec`), apt e dpkg.
+**Requisitos:** 
+Python 3.10 ou superior, PySide6 (ou PyQt5), systemd, polkit (`pkexec`), apt e dpkg.
 
 Ao atualizar a partir da 2.x, a antiga gestão de memória (swap, zram e zswap) é removida
 automaticamente, incluindo o seu serviço de arranque e a configuração em `/etc/mainuan-otimizador`.
 
 ## Estrutura do projeto
 
-```
 mainuan-otimizador/
 ├── src/                 código Python da aplicação
 │   ├── app.py           janela principal, tema, menu, Acerca e atalhos
