@@ -69,6 +69,7 @@ automaticamente, incluindo o seu serviço de arranque e a configuração em `/et
 
 ## Estrutura do projeto
 
+```
 mainuan-otimizador/
 ├── src/                 código Python da aplicação
 │   ├── app.py           janela principal, tema, menu, Acerca e atalhos
@@ -88,7 +89,7 @@ mainuan-otimizador/
 ├── CHANGELOG.md
 ├── LICENSE
 └── README.md
-
+```
 ## Licença
 
 Distribuído sob a licença **GPL-3.0 ou posterior**. Vê o ficheiro [LICENSE](LICENSE).
