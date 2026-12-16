@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>Mainuan</vendor>
+  <action id="org.mainuan.otimizador.helper">
+    <description>Alterar serviços do sistema e reparar pacotes</description>
+    <description xml:lang="en">Change system services and repair packages</description>
+    <description xml:lang="es">Cambiar servicios del sistema y reparar paquetes</description>
+    <description xml:lang="fr">Modifier les services du système et réparer des paquets</description>
+    <description xml:lang="pt_BR">Alterar serviços do sistema e reparar pacotes</description>
+    <message>É necessária autenticação para o MAINUAN OTIMIZADOR alterar serviços do sistema e reparar pacotes</message>
+    <message xml:lang="en">Authentication is required for MAINUAN OTIMIZADOR to change system services and repair packages</message>
+    <message xml:lang="es">Se requiere autenticación para que MAINUAN OTIMIZADOR cambie servicios del sistema y repare paquetes</message>
+    <message xml:lang="fr">Une authentification est requise pour que MAINUAN OTIMIZADOR modifie les services du système et répare des paquets</message>
+    <message xml:lang="pt_BR">É necessária autenticação para o MAINUAN OTIMIZADOR alterar serviços do sistema e reparar pacotes</message>
+    <icon_name>mainuan-otimizador</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/mainuan-otimizador/helper.py</annotate>
+    <annotate key="org.freedesktop.policykit.exec.allow_gui">true</annotate>
+  </action>
+</policyconfig>

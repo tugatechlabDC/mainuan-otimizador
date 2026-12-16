@@ -1,0 +1,73 @@
+.TH "MAINUAN-OTIMIZADOR" "1" "2026-12-16" "MAINUAN OTIMIZADOR 3.0.0" "Comandos do utilizador"
+.SH NOME
+mainuan-otimizador \- gestor dos serviços, temporizadores, registos e arranque do sistema
+.SH SINOPSE
+.B mainuan-otimizador
+[\fB\-h\fR] [\fB\-\-version\fR]
+.SH DESCRIÇÃO
+.B mainuan-otimizador
+é uma aplicação gráfica para controlar e vigiar os serviços do systemd sem a linha de comandos:
+.IP \[bu] 2
+.B Resumo:
+serviços ativos, inativos e falhados, saúde, tempo de arranque, próximos temporizadores,
+memória usada e erros registados nas últimas 24 horas.
+.IP \[bu]
+.B Serviços:
+todos os serviços do sistema e do utilizador; iniciar, parar, reiniciar, ativar e desativar,
+e ver o que mostra o \fBsystemctl status\fR. As unidades essenciais estão protegidas.
+.IP \[bu]
+.B Temporizadores:
+as tarefas agendadas, quando correram e quando voltam a correr; ativar ou desativar.
+.IP \[bu]
+.B Registos:
+o diário de todo o sistema ou de um serviço, com filtros, modo em direto e exportação.
+.IP \[bu]
+.B Diagnóstico:
+o que está avariado e o que pode ser reparado com apt, dpkg ou systemctl.
+.IP \[bu]
+.B Otimização:
+sugestões para desligar o que este computador não precisa.
+.IP \[bu]
+.B Análise de arranque:
+duração dos últimos arranques, fases, unidades mais lentas e cadeia crítica.
+.IP \[bu]
+.B Histórico:
+todas as alterações feitas na aplicação, com Desfazer.
+.SH OPÇÕES
+.TP
+.B \-h, \-\-help
+Mostra um resumo das opções e dos atalhos.
+.TP
+.B \-\-version
+Mostra a versão.
+.SH ATALHOS DE TECLADO
+.TP
+.B F1
+Acerca.
+.TP
+.B F5
+Atualiza a página atual.
+.TP
+.B Ctrl+I
+Mais informações da página.
+.TP
+.B Ctrl+Tab / Ctrl+Shift+Tab
+Página seguinte ou anterior.
+.TP
+.B Ctrl+Q
+Sai da aplicação.
+.SH FICHEIROS
+.TP
+.I /usr/share/polkit-1/actions/org.mainuan.otimizador.policy
+Política polkit das ações de administração.
+.TP
+.I ~/.config/mainuan-otimizador/history.json
+Histórico das alterações, usado por Desfazer.
+.SH AUTOR
+David Caixinha.
+.SH LICENÇA
+GPL-3.0 ou posterior.
+.SH VER TAMBÉM
+.BR systemctl (1),
+.BR journalctl (1),
+.BR systemd-analyze (1)

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.mainuan.otimizador</id>
+  <pkgname>mainuan-otimizador</pkgname>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>MAINUAN OTIMIZADOR</name>
+  <summary>Gestor dos serviços, temporizadores, registos e arranque do sistema</summary>
+  <summary xml:lang="en">Manager for the system's services, timers, logs and boot</summary>
+  <summary xml:lang="es">Gestor de los servicios, temporizadores, registros y arranque del sistema</summary>
+  <summary xml:lang="fr">Gestionnaire des services, minuteries, journaux et démarrage du système</summary>
+  <summary xml:lang="pt_BR">Gerenciador dos serviços, temporizadores, registros e inicialização do sistema</summary>
+  <description>
+    <p>
+      Mostra o que os serviços systemd do computador estão a fazer e permite controlá-los: iniciar, parar,
+      reiniciar, ativar e desativar serviços e temporizadores, ler o registo do sistema e de cada serviço,
+      ver quanto tempo demora o arranque e o que o atrasa, e obter sugestões sobre o que este computador
+      não precisa. Uma página de diagnóstico indica o que está avariado e repara-o com apt, dpkg ou
+      systemctl. Cada alteração fica registada num histórico e pode ser desfeita.
+    </p>
+    <p xml:lang="en">
+      Shows what the computer's systemd services are doing and lets you control them: start, stop, restart,
+      enable and disable services and timers, read the system and per-service logs, see how long the boot
+      takes and what slows it down, and get suggestions about what this computer does not need. A diagnosis
+      page tells what is broken and repairs it with apt, dpkg or systemctl. Every change is recorded in a
+      history and can be undone.
+    </p>
+  </description>
+  <categories>
+    <category>System</category>
+    <category>Settings</category>
+  </categories>
+  <keywords>
+    <keyword>systemd</keyword>
+    <keyword>services</keyword>
+    <keyword>timers</keyword>
+    <keyword>journal</keyword>
+    <keyword>boot</keyword>
+    <keyword>diagnosis</keyword>
+  </keywords>
+  <launchable type="desktop-id">mainuan-otimizador.desktop</launchable>
+  <provides>
+    <binary>mainuan-otimizador</binary>
+  </provides>
+  <developer id="org.mainuan">
+    <name>David Caixinha</name>
+  </developer>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="3.0.0" date="2026-12-16">
+      <description>
+        <p>Nova estrutura com oito páginas (Resumo, Serviços, Temporizadores, Registos, Diagnóstico, Otimização,
+          Análise de arranque e Histórico), menu por secções, cabeçalho em cada página e atalhos de teclado.
+          A gestão de memória (swap, zram e zswap) foi retirada.</p>
+      </description>
+    </release>
+    <release version="2.0" date="2026-11-26"/>
+  </releases>
+</component>

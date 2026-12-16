@@ -1,0 +1,19 @@
+#!/bin/sh
+set -e
+if [ "$1" = "configure" ]; then
+    command -v gtk-update-icon-cache >/dev/null 2>&1 && gtk-update-icon-cache -q -t -f /usr/share/icons/hicolor 2>/dev/null || true
+    command -v update-desktop-database >/dev/null 2>&1 && update-desktop-database -q /usr/share/applications 2>/dev/null || true
+    # Atualização a partir da 2.x: a gestão de memória (swap/zram/zswap) foi retirada.
+    # Remove a ligação do antigo serviço de arranque e a configuração que ele aplicava.
+    if [ -n "$2" ] && dpkg --compare-versions "$2" lt 3.0.0; then
+        rm -f /etc/systemd/system/multi-user.target.wants/mainuan-otimizador.service
+        rm -rf /etc/mainuan-otimizador
+        if [ -e /swapfile.mainuan ]; then
+            if swapoff /swapfile.mainuan 2>/dev/null || ! grep -q "^/swapfile.mainuan " /proc/swaps; then
+                rm -f /swapfile.mainuan
+            fi
+        fi
+        if [ -d /run/systemd/system ]; then systemctl daemon-reload || true; fi
+    fi
+fi
+exit 0

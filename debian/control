@@ -1,0 +1,16 @@
+Package: mainuan-otimizador
+Version: 3.0.0
+Section: admin
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.10), python3-pyside6.qtcore | python3-pyqt5, python3-pyside6.qtgui | python3-pyqt5, python3-pyside6.qtwidgets | python3-pyqt5, pkexec | policykit-1, systemd, apt, dpkg
+Recommends: libglib2.0-bin
+Maintainer: David Caixinha <noreply@mainuan.local>
+Description: MAINUAN OTIMIZADOR - serviços, temporizadores, registos e arranque do sistema
+ Mostra o que os serviços systemd do computador estão a fazer e permite
+ controlá-los: iniciar, parar, reiniciar, ativar e desativar serviços e
+ temporizadores, ler o registo do sistema e de cada serviço, ver quanto
+ tempo demora o arranque e o que o atrasa, e obter sugestões sobre o que
+ este computador não precisa. Uma página de diagnóstico indica o que está
+ avariado e repara-o com apt, dpkg ou systemctl, mostrando primeiro o que
+ vai mudar. Cada alteração fica registada num histórico e pode ser desfeita.

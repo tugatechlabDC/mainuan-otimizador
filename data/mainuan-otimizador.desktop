@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=MAINUAN OTIMIZADOR
+GenericName=Gestor de serviços do sistema
+GenericName[en]=System service manager
+GenericName[es]=Gestor de servicios del sistema
+GenericName[fr]=Gestionnaire des services du système
+GenericName[pt_BR]=Gerenciador de serviços do sistema
+Comment=Serviços, temporizadores, registos, diagnóstico, otimização e análise de arranque
+Comment[en]=Services, timers, logs, diagnosis, optimization and boot analysis
+Comment[es]=Servicios, temporizadores, registros, diagnóstico, optimización y análisis de arranque
+Comment[fr]=Services, minuteries, journaux, diagnostic, optimisation et analyse du démarrage
+Comment[pt_BR]=Serviços, temporizadores, registros, diagnóstico, otimização e análise de inicialização
+Exec=mainuan-otimizador
+Icon=mainuan-otimizador
+Terminal=false
+Categories=System;Settings;
+StartupNotify=true
+StartupWMClass=mainuan-otimizador
+Keywords=systemd;serviços;services;temporizadores;timers;registos;journal;logs;diagnóstico;diagnosis;otimizar;optimize;arranque;boot;histórico;
+Keywords[en]=systemd;services;timers;journal;logs;diagnosis;optimize;boot;history;
+Keywords[es]=systemd;servicios;temporizadores;registro;diagnóstico;optimizar;arranque;historial;
+Keywords[fr]=systemd;services;minuteries;journal;diagnostic;optimiser;démarrage;historique;
+Keywords[pt_BR]=systemd;serviços;temporizadores;registros;diagnóstico;otimizar;inicialização;histórico;
